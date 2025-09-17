@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="1024" prefWidth="1442" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="StartScreenController">
+   <ImageView fitHeight="1073.0" fitWidth="1505.0" layoutY="-31.0">
+      <image>
+         <Image url="@resource/ramca.jpg" />
+      </image>
+   </ImageView>
+    <VBox alignment="center" layoutX="410.0" layoutY="309.0" prefHeight="383.0" prefWidth="647.0" spacing="20" AnchorPane.leftAnchor="410.0" AnchorPane.rightAnchor="390.0" AnchorPane.topAnchor="309.0">
+        <Label style="-fx-font-size: 28px; -fx-font-weight: bold;" text="Welcome to the game!" textFill="#232523">
+         <font>
+            <Font name="AppleGothic Regular" size="18.0" />
+         </font></Label>
+        <TextField fx:id="nameField" prefHeight="43.0" prefWidth="558.0" promptText="Enter your nickname" style="-fx-background-radius: 30;" />
+        <HBox alignment="center" spacing="20">
+            <HBox alignment="CENTER" layoutX="400" layoutY="250" spacing="20">
+                <VBox alignment="CENTER" spacing="5">
+                    <Button fx:id="warriorButton" prefHeight="100" prefWidth="100" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-border-width: 2;">
+                        <graphic>
+                            <ImageView fitHeight="100" fitWidth="100">
+                                <Image url="@resource/warrion.jpg" />
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Label text="Warrior" />
+                </VBox>
+                <VBox alignment="CENTER" spacing="5">
+                    <Button fx:id="wizardButton" prefHeight="100" prefWidth="100" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-border-width: 2;">
+                        <graphic>
+                            <ImageView fitHeight="100" fitWidth="100">
+                                <Image url="@resource/wizzard.jpg" />
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Label text="Wizard" />
+                </VBox>
+                <VBox alignment="CENTER" spacing="5">
+                    <Button fx:id="bardButton" prefHeight="100" prefWidth="100" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-border-width: 2;">
+                        <graphic>
+                            <ImageView fitHeight="100" fitWidth="100">
+                                <Image url="@resource/bard.jpg" />
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Label text="Bard" />
+                </VBox>
+                <VBox alignment="CENTER" spacing="5">
+                    <Button fx:id="paladinButton" prefHeight="100" prefWidth="100" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-border-width: 2;">
+                        <graphic>
+                            <ImageView fitHeight="100" fitWidth="100">
+                                <Image url="@resource/paladin.jpg" />
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Label text="Paladin" />
+                </VBox>
+            </HBox>
+        </HBox>
+        <Button fx:id="startButton" onAction="#startGame" prefHeight="50" prefWidth="200" style="-fx-background-color: #2C3F3F; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 25;" text="Start the game" />
+    </VBox>
+</AnchorPane>
